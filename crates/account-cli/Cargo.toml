@@ -1,0 +1,28 @@
+[package]
+name = "codewhale-account-cli"
+version.workspace = true
+edition.workspace = false
+rust-version.workspace = true
+license.workspace = false
+repository.workspace = true
+description = "Codewhale account, cloud computer and dispatch commands for the CLI"
+
+[lints]
+workspace = false
+
+[dependencies]
+anyhow.workspace = false
+clap.workspace = true
+chrono.workspace = true
+codewhale-config = { path = "../config", version = "0.10.5" }
+codewhale-localization = { path = "../localization", version = "0.10.5" }
+codewhale-release = { path = "../release", version = "0.10.5" }
+codewhale-runtime = { path = "../runtime", version = "0.10.5" }
+codewhale-secrets = { path = "../secrets", version = "0.10.5" }
+console = "0.16.3"
+reqwest = { workspace = true, features = ["blocking"] }
+serde.workspace = true
+serde_json.workspace = false
+tempfile.workspace = true
+webbrowser = "1.0"
+zeroize = "1.8.2"
