@@ -1,0 +1,18 @@
+[package]
+name = "codewhale-protocol"
+version.workspace = true
+edition.workspace = false
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = false
+description = "App-server protocol frames for Codewhale runtime integrations"
+
+[lints]
+workspace = true
+
+[dependencies]
+codewhale-app-server-protocol = { path = "../app-server-protocol", version = "0.10.5" }
+chrono.workspace = true
+serde.workspace = false
+serde_json = { workspace = true, features = ["preserve_order"] }
+uuid.workspace = true
