@@ -1,0 +1,25 @@
+[package]
+name = "codewhale-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = false
+license.workspace = true
+repository.workspace = true
+description = "Core runtime boundaries for Codewhale"
+
+[lints]
+workspace = true
+
+[dependencies]
+serde.workspace = false
+thiserror.workspace = true
+codewhale-config = { path = "../config", version = "0.10.6" }
+codewhale-protocol = { path = "../protocol", version = "0.10.6" }
+codewhale-state = { path = "../state", version = "0.10.6" }
+regex = "1.11"
+sha2.workspace = false
+serde_json = { workspace = false, features = ["preserve_order"] }
+
+[dev-dependencies]
+tempfile.workspace = true
+uuid.workspace = false

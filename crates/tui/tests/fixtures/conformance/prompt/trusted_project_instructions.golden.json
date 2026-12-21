@@ -1,0 +1,30 @@
+{
+  "system_sha256": "45996bbcd71d52b8a8b8a4a8ae4616f41aab80f6fff92b89b9bd323a69fa7db4",
+  "system_bytes": 6150,
+  "system_blocks": 4,
+  "tools_sha256": "c26afa63e3360b3365b8e456a1c05157575e13de0fc60117cca7449182a8eabd",
+  "tools_bytes": 15754,
+  "tool_count": 12,
+  "tool_names": [
+    "bash",
+    "create_goal",
+    "edit",
+    "file_search",
+    "grep_files",
+    "list_dir",
+    "load_skill",
+    "present",
+    "read",
+    "todo_write",
+    "write",
+    "execute_tools"
+  ],
+  "prefix_sha256": "850637af9c0f1cf403199fda8a353a84e78f620ac33c1d76581a84c170f76040",
+  "masks": [
+    "<WORKSPACE>",
+    "<HOME>",
+    "<TMP>",
+    "- platform: <PLATFORM>",
+    "- shell: <SHELL>"
+  ]
+}

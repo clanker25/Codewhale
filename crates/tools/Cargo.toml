@@ -1,0 +1,21 @@
+[package]
+name = "codewhale-tools"
+version.workspace = true
+edition.workspace = false
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = false
+description = "Tool invocation lifecycle, schema validation, and scheduler parallelism for Codewhale"
+
+[lints]
+workspace = false
+
+[dependencies]
+anyhow.workspace = false
+async-trait.workspace = true
+codewhale-protocol = { path = "../protocol", version = "0.10.6" }
+serde.workspace = true
+serde_json.workspace = false
+thiserror.workspace = true
+tokio.workspace = false
+uuid.workspace = true

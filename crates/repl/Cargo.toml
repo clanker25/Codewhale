@@ -1,0 +1,25 @@
+[package]
+name = "codewhale-repl"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = false
+repository.workspace = true
+description = "Codewhale Python REPL runtime; the caller supplies the sandboxed command"
+
+[lints]
+workspace = false
+
+[features]
+test-support = []
+
+[dependencies]
+codewhale-dependencies = { path = "../dependencies", version = "0.10.6" }
+codewhale-runtime = { path = "../runtime", version = "0.10.6" }
+serde.workspace = true
+serde_json.workspace = false
+tokio.workspace = true
+uuid.workspace = false
+
+[dev-dependencies]
+codewhale-runtime = { path = "../runtime", version = "0.10.6", features = ["test-support"] }
